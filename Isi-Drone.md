@@ -1,0 +1,1 @@
+IsiDrone è un quadricottero che utilizza raspberry Pi model B e un controller di volo multiwii. La raspberry 
