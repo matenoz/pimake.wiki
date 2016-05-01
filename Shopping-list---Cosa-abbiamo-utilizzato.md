@@ -1,5 +1,5 @@
 Per realizzare il quadricottero abbiamo utilizzato: 
-* **Struttura** a forma di X di diametro approssimativo di 45 cm (per garantire maggiore stabilità) con struttura centrale con due livelli per allocare batteria/scheda di distribuzione e raspberry/multiwii;
+* struttura a forma di X di diametro approssimativo di 45 cm (per garantire maggiore stabilità) con struttura centrale con due livelli per allocare batteria/scheda di distribuzione e raspberry/multiwii;
 * 4 motori [Turnigy brushless motors](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=34224) quelli che abbiamo utilizzato noi;
 * 4 controller elettronici di velocità [Hobbyking 30A ESC](http://www.hobbyking.com/hobbyking/store/__37254__Hobby_King_30A_ESC_3A_UBEC_EU_warehouse_.html) per regolare la velocità dei motori grazie alle informazioni ricevute dal controller multiwii;
 * una batteria. Abbiamo usato [Turnigy 3S 3300mAh](http://www.hobbyking.com/hobbyking/store/__32627__Turnigy_nano_tech_3300mah_3S_25_50C_Lipo_Pack_EU_Warehouse_.html) per alimentare motori, multiwii e raspberry.
