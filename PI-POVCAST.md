@@ -1,3 +1,3 @@
 Persistence of vision 
 
-POVCast machine
+POVCast spherical display
